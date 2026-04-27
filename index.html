@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nails Addict — Salón de uñas de lujo en Harlem, Nueva York. Manicuras, pedicuras y arte de uñas premium por artistas maestras." data-en="Nails Addict — Luxury nail salon in Harlem, New York. Premium manicures, pedicures, and nail art by master artists.">
+    <title data-en="Nails Addict — Luxury Nail Salon in New York">Nails Addict — Salón de Uñas de Lujo en Nueva York</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-title">NAILS ADDICT</div>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-main">Nails Addict</span>
+                <span class="logo-sub">NEW YORK</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" data-en="Home">Inicio</a></li>
+                <li><a href="#about" data-en="About">Nosotros</a></li>
+                <li><a href="#services" data-en="Services">Servicios</a></li>
+                <li><a href="#gallery" data-en="Gallery">Galería</a></li>
+                <li><a href="#hours" data-en="Hours">Horarios</a></li>
+                <li><a href="#visit" data-en="Visit">Visítanos</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                    <span class="lang-opt active" data-lang="es">ES</span>
+                    <span class="lang-divider">|</span>
+                    <span class="lang-opt" data-lang="en">EN</span>
+                </button>
+                <a href="tel:+16463295183" class="nav-cta">
+                    <i class="fas fa-phone-alt"></i>
+                    <span data-en="Book Now">Reservar</span>
+                </a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/images/gallery-1.jpg">
+                <source src="assets/video/hero.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-vignette"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-line"></span>
+                <span class="badge-text" data-en="Harlem's Premier Nail Atelier">El Atelier de Uñas Premier de Harlem</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-line">Nails</span>
+                <span class="hero-title-line hero-title-accent"><em>Addict</em></span>
+            </h1>
+            <p class="hero-subtitle" data-en="Where artistry meets obsession. A sanctuary of luxury nail craftsmanship in the heart of New York.">Donde el arte se encuentra con la obsesión. Un santuario de artesanía de uñas de lujo en el corazón de Nueva York.</p>
+            <div class="hero-buttons">
+                <a href="tel:+16463295183" class="btn btn-primary">
+                    <span data-en="Reserve Your Seat">Reserva tu Cita</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#services" class="btn btn-ghost">
+                    <span data-en="Explore Services">Explorar Servicios</span>
+                </a>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll">
+            <span class="scroll-text" data-en="Scroll">Desliza</span>
+            <span class="scroll-line"></span>
+        </a>
+    </section>
+
+    <section class="marquee">
+        <div class="marquee-track">
+            <span data-en="Luxury Manicures">Manicuras de Lujo</span><span class="marquee-dot">✦</span>
+            <span data-en="Bespoke Nail Art">Arte de Uñas a Medida</span><span class="marquee-dot">✦</span>
+            <span data-en="Gel Extensions">Extensiones de Gel</span><span class="marquee-dot">✦</span>
+            <span data-en="Spa Pedicures">Pedicuras Spa</span><span class="marquee-dot">✦</span>
+            <span data-en="Luxury Manicures">Manicuras de Lujo</span><span class="marquee-dot">✦</span>
+            <span data-en="Bespoke Nail Art">Arte de Uñas a Medida</span><span class="marquee-dot">✦</span>
+            <span data-en="Gel Extensions">Extensiones de Gel</span><span class="marquee-dot">✦</span>
+            <span data-en="Spa Pedicures">Pedicuras Spa</span><span class="marquee-dot">✦</span>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-grid">
+            <div class="about-image-wrapper">
+                <div class="about-image-frame">
+                    <img src="assets/images/gallery-2.jpg" alt="Arte de uñas de lujo en Nails Addict">
+                </div>
+                <div class="about-image-secondary">
+                    <img src="assets/images/gallery-3.jpg" alt="Detalle de trabajo premium">
+                </div>
+                <div class="about-image-badge">
+                    <span class="badge-number">Est.</span>
+                    <span class="badge-year">NYC</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="section-label">
+                    <span class="label-line"></span>
+                    <span data-en="About the Atelier">Sobre el Atelier</span>
+                </div>
+                <h2 class="section-title" data-en-html="A Devotion to<br><em>Exquisite Detail</em>">Una Devoción al<br><em>Detalle Exquisito</em></h2>
+                <p class="about-lead" data-en="At Nails Addict, every set tells a story. We blend precision craftsmanship with the soul of New York style, transforming each visit into a ritual of beauty and indulgence.">En Nails Addict, cada diseño cuenta una historia. Fusionamos artesanía de precisión con el alma del estilo neoyorquino, transformando cada visita en un ritual de belleza e indulgencia.</p>
+                <p class="about-text" data-en="From flawless French tips to hand-painted couture, our master artists are obsessed with the details that make nails unforgettable. Expect premium products, pristine tools, and the kind of undivided attention that turns a simple appointment into a signature experience.">Desde impecables puntas francesas hasta diseños couture pintados a mano, nuestras artistas maestras viven obsesionadas con los detalles que hacen inolvidables las uñas. Espera productos premium, herramientas impecables y esa atención incondicional que convierte una simple cita en una experiencia única.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label" data-en-html="Hygienic<br>Tools">Herramientas<br>Higiénicas</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">5★</span>
+                        <span class="stat-label" data-en-html="Client<br>Rated">Valoración<br>Clientes</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label" data-en-html="Designs<br>Available">Diseños<br>Disponibles</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="section-header">
+            <div class="section-label centered">
+                <span class="label-line"></span>
+                <span data-en="The Menu">El Menú</span>
+                <span class="label-line"></span>
+            </div>
+            <h2 class="section-title centered" data-en-html="Signature <em>Services</em>">Servicios <em>Exclusivos</em></h2>
+            <p class="section-subtitle" data-en="A curated selection of treatments, each designed to indulge, elevate, and last.">Una selección curada de tratamientos, cada uno diseñado para consentir, elevar y perdurar.</p>
+        </div>
+
+        <div class="services-grid">
+            <article class="service-card">
+                <div class="service-number">01</div>
+                <div class="service-icon"><i class="fas fa-gem"></i></div>
+                <h3 class="service-title" data-en="Luxury Manicure">Manicura de Lujo</h3>
+                <p class="service-description" data-en="Meticulous cuticle care, precision shaping, and a flawless polish finish using only premium lacquers.">Cuidado meticuloso de cutículas, limado de precisión y un acabado impecable con lacas premium.</p>
+                <div class="service-accent"></div>
+            </article>
+
+            <article class="service-card service-card-feature">
+                <div class="service-number">02</div>
+                <div class="service-icon"><i class="fas fa-star"></i></div>
+                <h3 class="service-title" data-en="Bespoke Nail Art">Arte de Uñas a Medida</h3>
+                <p class="service-description" data-en="Hand-painted couture designs, crystals, chrome, and 3D accents — tailored to your vision.">Diseños couture pintados a mano, cristales, cromo y detalles 3D — a la medida de tu visión.</p>
+                <div class="service-accent"></div>
+                <span class="service-tag" data-en="Signature">Exclusivo</span>
+            </article>
+
+            <article class="service-card">
+                <div class="service-number">03</div>
+                <div class="service-icon"><i class="fas fa-hand-sparkles"></i></div>
+                <h3 class="service-title" data-en="Gel Extensions">Extensiones de Gel</h3>
+                <p class="service-description" data-en="Sculpted length and strength with soft gel or acrylic, shaped to perfection and built to last.">Largo y resistencia esculpidos con gel suave o acrílico, modelados a la perfección y hechos para durar.</p>
+                <div class="service-accent"></div>
+            </article>
+
+            <article class="service-card">
+                <div class="service-number">04</div>
+                <div class="service-icon"><i class="fas fa-spa"></i></div>
+                <h3 class="service-title" data-en="Spa Pedicure">Pedicura Spa</h3>
+                <p class="service-description" data-en="A restorative ritual — exfoliation, warm soak, massage, and the finishing polish of your choice.">Un ritual restaurador — exfoliación, baño tibio, masaje y el esmalte final de tu elección.</p>
+                <div class="service-accent"></div>
+            </article>
+
+            <article class="service-card">
+                <div class="service-number">05</div>
+                <div class="service-icon"><i class="fas fa-crown"></i></div>
+                <h3 class="service-title" data-en="French & Ombré">Francesa y Ombré</h3>
+                <p class="service-description" data-en="The timeless French and soft ombré, executed with surgical precision for an unmistakably chic finish.">La francesa atemporal y el ombré suave, ejecutados con precisión quirúrgica para un acabado inconfundiblemente chic.</p>
+                <div class="service-accent"></div>
+            </article>
+
+            <article class="service-card service-card-more">
+                <div class="service-number">+</div>
+                <div class="service-icon"><i class="fas fa-sparkles"></i></div>
+                <h3 class="service-title" data-en="& Many More Services">Y Muchos Servicios Más</h3>
+                <p class="service-description" data-en="From nail repairs to custom designs and seasonal collections — call us and we'll find the perfect service for you.">Desde reparaciones hasta diseños personalizados y colecciones de temporada — llámanos y encontramos el servicio perfecto para ti.</p>
+                <div class="service-accent"></div>
+                <a href="tel:+16463295183" class="btn btn-primary service-book-btn">
+                    <i class="fas fa-phone-alt"></i>
+                    <span data-en="Book Now">Reservar Ahora</span>
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <div class="section-label centered">
+                <span class="label-line"></span>
+                <span data-en="The Gallery">La Galería</span>
+                <span class="label-line"></span>
+            </div>
+            <h2 class="section-title centered" data-en-html="Works of <em>Art</em>">Obras de <em>Arte</em></h2>
+            <p class="section-subtitle" data-en="A glimpse into the craft. Each set — a one-of-a-kind creation.">Un vistazo al arte. Cada diseño — una creación única en su clase.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item gallery-tall">
+                <img src="assets/images/gallery-1.jpg" alt="Diseño de uñas 1">
+                <div class="gallery-overlay"><i class="fas fa-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery-2.jpg" alt="Diseño de uñas 2">
+                <div class="gallery-overlay"><i class="fas fa-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery-3.jpg" alt="Diseño de uñas 3">
+                <div class="gallery-overlay"><i class="fas fa-plus"></i></div>
+            </div>
+            <div class="gallery-item gallery-wide">
+                <img src="assets/images/gallery-4.jpg" alt="Diseño de uñas 4">
+                <div class="gallery-overlay"><i class="fas fa-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery-5.jpg" alt="Diseño de uñas 5">
+                <div class="gallery-overlay"><i class="fas fa-plus"></i></div>
+            </div>
+            <div class="gallery-item gallery-tall">
+                <img src="assets/images/gallery-6.jpg" alt="Diseño de uñas 6">
+                <div class="gallery-overlay"><i class="fas fa-plus"></i></div>
+            </div>
+            <div class="gallery-item gallery-tall">
+                <img src="assets/images/ig-5.jpg" alt="Diseño de uñas 7">
+                <div class="gallery-overlay"><i class="fas fa-plus"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="instagram-cta">
+        <div class="ig-container">
+            <div class="ig-content">
+                <div class="section-label">
+                    <span class="label-line"></span>
+                    <span>@nailsby.jlo</span>
+                </div>
+                <h2 class="section-title" data-en-html="Follow the<br><em>Obsession</em>">Sigue la<br><em>Obsesión</em></h2>
+                <p class="ig-text" data-en="Step inside the studio. Watch the process. Fall in love with the details — all on Instagram.">Entra al estudio. Mira el proceso. Enamórate de los detalles — todo en Instagram.</p>
+                <a href="https://www.instagram.com/nailsby.jlo/" target="_blank" rel="noopener" class="btn btn-primary btn-ig">
+                    <i class="fab fa-instagram"></i>
+                    <span data-en="Follow @nailsby.jlo">Seguir @nailsby.jlo</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="ig-visual">
+                <a href="https://www.instagram.com/nailsby.jlo/" target="_blank" rel="noopener" class="ig-tile ig-tile-1">
+                    <img src="assets/images/ig-1.jpg" alt="Publicación de Instagram">
+                    <div class="ig-tile-overlay"><i class="fab fa-instagram"></i></div>
+                </a>
+                <a href="https://www.instagram.com/nailsby.jlo/" target="_blank" rel="noopener" class="ig-tile ig-tile-2">
+                    <img src="assets/images/ig-2.jpg" alt="Publicación de Instagram">
+                    <div class="ig-tile-overlay"><i class="fab fa-instagram"></i></div>
+                </a>
+                <a href="https://www.instagram.com/nailsby.jlo/" target="_blank" rel="noopener" class="ig-tile ig-tile-3">
+                    <img src="assets/images/ig-3.jpg" alt="Publicación de Instagram">
+                    <div class="ig-tile-overlay"><i class="fab fa-instagram"></i></div>
+                </a>
+                <a href="https://www.instagram.com/nailsby.jlo/" target="_blank" rel="noopener" class="ig-tile ig-tile-4">
+                    <img src="assets/images/ig-4.jpg" alt="Publicación de Instagram">
+                    <div class="ig-tile-overlay"><i class="fab fa-instagram"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="hours" id="hours">
+        <div class="hours-grid">
+            <div class="hours-content">
+                <div class="section-label">
+                    <span class="label-line"></span>
+                    <span data-en="Opening Hours">Horarios de Atención</span>
+                </div>
+                <h2 class="section-title" data-en-html="By <em>Appointment</em><br>& Walk-In">Con <em>Cita</em><br>y Sin Cita</h2>
+                <p class="hours-intro" data-en="We recommend reserving in advance — our most sought-after slots book out quickly.">Recomendamos reservar con anticipación — nuestros horarios más solicitados se agotan rápido.</p>
+                <ul class="hours-list">
+                    <li><span class="day" data-en="Monday">Lunes</span><span class="time">10:30 AM – 7:30 PM</span></li>
+                    <li><span class="day" data-en="Tuesday">Martes</span><span class="time">10:30 AM – 7:30 PM</span></li>
+                    <li><span class="day" data-en="Wednesday">Miércoles</span><span class="time">10:30 AM – 7:30 PM</span></li>
+                    <li><span class="day" data-en="Thursday">Jueves</span><span class="time">10:30 AM – 7:30 PM</span></li>
+                    <li><span class="day" data-en="Friday">Viernes</span><span class="time">10:30 AM – 7:30 PM</span></li>
+                    <li><span class="day" data-en="Saturday">Sábado</span><span class="time">10:30 AM – 7:30 PM</span></li>
+                    <li class="closed"><span class="day" data-en="Sunday">Domingo</span><span class="time" data-en="Closed">Cerrado</span></li>
+                </ul>
+                <a href="tel:+16463295183" class="btn btn-primary">
+                    <i class="fas fa-phone-alt"></i>
+                    <span data-en="Call to Book">Llamar para Reservar</span>
+                </a>
+            </div>
+            <div class="hours-image">
+                <img src="assets/images/gallery-5.jpg" alt="Interior de Nails Addict">
+                <div class="hours-image-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="visit" id="visit">
+        <div class="section-header">
+            <div class="section-label centered">
+                <span class="label-line"></span>
+                <span data-en="Come Visit">Visítanos</span>
+                <span class="label-line"></span>
+            </div>
+            <h2 class="section-title centered" data-en-html="In the Heart<br>of <em>Harlem</em>">En el Corazón<br>de <em>Harlem</em></h2>
+        </div>
+
+        <div class="visit-grid">
+            <div class="visit-info">
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3 class="info-title" data-en="Address">Dirección</h3>
+                    <p class="info-text">3631 Broadway<br>New York, NY 10031</p>
+                    <a href="https://maps.google.com/?q=3631+Broadway+New+York+NY+10031" target="_blank" rel="noopener" class="info-link"><span data-en="Get Directions">Cómo Llegar</span> <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h3 class="info-title" data-en="Phone">Teléfono</h3>
+                    <p class="info-text">(646) 329-5183</p>
+                    <a href="tel:+16463295183" class="info-link"><span data-en="Call Now">Llamar Ahora</span> <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="fab fa-instagram"></i></div>
+                    <h3 class="info-title">Instagram</h3>
+                    <p class="info-text">@nailsby.jlo</p>
+                    <a href="https://www.instagram.com/nailsby.jlo/" target="_blank" rel="noopener" class="info-link"><span data-en="Follow">Seguir</span> <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="visit-map">
+                <iframe
+                    src="https://www.google.com/maps?q=3631+Broadway+New+York+NY+10031&output=embed"
+                    width="100%"
+                    height="100%"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación Nails Addict">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">Nails Addict</div>
+                <p class="footer-tagline" data-en="Luxury. Artistry. Obsession.">Lujo. Arte. Obsesión.</p>
+            </div>
+            <div class="footer-cols">
+                <div class="footer-col">
+                    <h4 data-en="Visit">Visítanos</h4>
+                    <p>3631 Broadway<br>New York, NY 10031</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Contact">Contacto</h4>
+                    <p><a href="tel:+16463295183">(646) 329-5183</a></p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Follow">Síguenos</h4>
+                    <p><a href="https://www.instagram.com/nailsby.jlo/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> @nailsby.jlo</a></p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Nails Addict New York. <span data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+            <p class="footer-craft" data-en="Crafted with devotion in Harlem">Hecho con devoción en Harlem</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
